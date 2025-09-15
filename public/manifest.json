@@ -1,0 +1,25 @@
+{
+  "short_name": "General & Family",
+  "name": "General & Family",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "https://res.cloudinary.com/dvybb2xnc/image/upload/v1757930997/%D8%B4%D8%B9%D8%A7%D8%B1_%D8%A7%D8%B2%D8%B1%D9%82_%D9%88%D8%A7%D8%AE%D8%B6%D8%B1_%D8%AD%D8%AF%D9%8A%D8%AB_%D8%B9%D8%B5%D8%B1%D9%8A_%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9_%D8%B7%D8%A8%D9%8A%D8%A9_s4ujav.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://res.cloudinary.com/dvybb2xnc/image/upload/v1757930997/%D8%B4%D8%B9%D8%A7%D8%B1_%D8%A7%D8%B2%D8%B1%D9%82_%D9%88%D8%A7%D8%AE%D8%B6%D8%B1_%D8%AD%D8%AF%D9%8A%D8%AB_%D8%B9%D8%B5%D8%B1%D9%8A_%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9_%D8%B7%D8%A8%D9%8A%D8%A9_s4ujav.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f7b267",
+  "background_color": "#ffffff"
+}

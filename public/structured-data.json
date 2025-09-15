@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "General & Family",
+  "description": "Professional healthcare services in Bahrain. Expert medical clinic providing comprehensive health solutions, family medicine, and preventive care.",
+  "url": "https://general-family.vercel.app",
+  "logo": "https://general-family.vercel.app/general-family-logo.png",
+  "image": "https://general-family.vercel.app/general-family-logo.png",
+  "telephone": "+973 17676765",
+  "email": "info@generalfamily.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "PMI, Road 4574, Block 745, Building 2486",
+    "addressLocality": "Sanad",
+    "addressRegion": "Manama",
+    "addressCountry": "BH",
+    "postalCode": "745"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 26.0667,
+    "longitude": 50.5853
+  },
+  "openingHours": [
+    "Mo-Fr 08:00-18:00",
+    "Sa 09:00-15:00",
+    "Su 00:00-23:59"
+  ],
+  "priceRange": "$$",
+  "paymentAccepted": ["Cash", "Credit Card", "Insurance"],
+  "currenciesAccepted": "BHD",
+  "medicalSpecialty": "General Practice",
+  "availableService": [
+    {
+      "@type": "MedicalProcedure",
+      "name": "General Health Checkup",
+      "description": "Comprehensive health examination and consultation"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Family Medicine",
+      "description": "Primary care for all family members from children to adults"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Preventive Care",
+      "description": "Health screenings, vaccinations, and wellness programs"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Chronic Disease Management",
+      "description": "Management of diabetes, hypertension, and other chronic conditions"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Pediatric Care",
+      "description": "Specialized healthcare for infants, children, and adolescents"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Emergency Care",
+      "description": "24/7 emergency medical services"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "General & Family Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Health Checkup",
+          "description": "Comprehensive medical examination and consultation"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Family Consultation",
+          "description": "Primary care consultation for the whole family"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Emergency Medical Care",
+          "description": "24/7 emergency medical services"
+        }
+      }
+    ]
+  },
+  "sameAs": [
+    "https://www.facebook.com/generalfamily",
+    "https://www.instagram.com/generalfamily",
+    "https://www.linkedin.com/company/general-family"
+  ],
+  "areaServed": {
+    "@type": "Country",
+    "name": "Bahrain"
+  },
+  "serviceArea": {
+    "@type": "GeoCircle",
+    "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": 26.0667,
+      "longitude": 50.5853
+    },
+    "geoRadius": "50000"
+  }
+}
